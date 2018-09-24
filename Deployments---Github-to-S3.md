@@ -19,7 +19,7 @@ If you have not already signed up for Amazon Web Services, do that first. Start 
 
 Next you'll need to generate an "IAM" account, which is like an account inside your account. (IAM accounts can have a more limited set of specific permissions.) To do this, first go to the [AWS console](https://console.aws.amazon.com). Then select "IAM" under "Services":
 
-[[https://github.com/brockfanning/sdg-indicators-1.wiki/blob/master/images/github-to-s3--go-to-iam.png|alt=Going to IAM from AWS console]]
+[[images/github-to-s3--go-to-iam.png|alt=Going to IAM from AWS console]]
 
 Select "Users" in the left sidebar, and then select "Add user".
 
