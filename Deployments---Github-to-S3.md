@@ -1,5 +1,3 @@
-# Deployment approach: Github to AWS S3
-
 When deciding how to deploy and host the "production" version of your National Reporting Platform (NRP), you have many choices. This article will discuss one possible choice: deploying to Amazon Web Services (AWS) S3.
 
 ## Why (and why not) Amazon Web Services S3?
