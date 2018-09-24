@@ -49,7 +49,7 @@ Continue through the options, leaving everything at defaults, by click "Next" al
 
 After, select the bucket's name to continue configuration.
 
-[[images/github-to-s3--bucket--configurate.png|alt=Configure the S3 bucket]]
+[[images/github-to-s3--bucket--configure.png|alt=Configure the S3 bucket]]
 
 Select the "Properties" tab, and then click anywhere in the "Static website hosting" block.
 
