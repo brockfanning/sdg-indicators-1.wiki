@@ -23,15 +23,15 @@ Next you'll need to generate an "IAM" account, which is like an account inside y
 
 Select "Users" in the left sidebar, and then select "Add user".
 
-![Start adding a new user](/images/github-to-s3--add-new-user--start.png)
+[[images/github-to-s3--add-new-user--start.png|alt=Start adding a new user]]
 
 Give it any username (such as "Deployer") and check the box next to "Programmatic access". Then select "Next: Permissions".
 
-![Entering a username](/images/github-to-s3--add-new-user--username.png)
+[[images/github-to-s3--add-new-user--username.png|alt=Entering a username]]
 
 Select "Attach existing policies directly". Then check the box next to "AdministratorAccess", and select "Next: Review".
 
-![Attaching a policy](/images/github-to-s3--add-new-user--policy.png)
+[[images/github-to-s3--add-new-user--policy.png|alt=Attaching a policy]]
 
 If everything looks right, select "Create user". Then select "Download CSV" to download a copy of your credentials. Save this file on your computer in a safe place. You will need to refer to it later. **You should never send/upload/show this file to anyone!**
 
@@ -39,25 +39,25 @@ If everything looks right, select "Create user". Then select "Download CSV" to d
 
 Now switch over to S3, by selecting "S3" under "Services":
 
-![Going to S3 from AWS console](/images/github-to-s3--go-to-s3.png)
+[[images/github-to-s3--go-to-s3.png|alt=Going to S3 from AWS console]]
 
 Select "Create bucket". Under "Bucket Name", enter the domain name that end-users will use to view your NRP. For example, "www.my-sdg-nrp.org". Under "Region", select an appropriate region. Then select "Next".
 
-![Creating an S3 bucket](/images/github-to-s3--bucket--create.png)
+[[images/github-to-s3--bucket--create.png|alt=Creating an S3 bucket]]
 
 Continue through the options, leaving everything at defaults, by click "Next" all the way to the end, and then "Create bucket"
 
 After, select the bucket's name to continue configuration.
 
-![Configure the S3 bucket](/images/github-to-s3--bucket--configurate.png)
+[[images/github-to-s3--bucket--configurate.png|alt=Configure the S3 bucket]]
 
 Select the "Properties" tab, and then click anywhere in the "Static website hosting" block.
 
-![Open the static website settings](/images/github-to-s3--bucket--website--open.png)
+[[images/github-to-s3--bucket--website--open.png|alt=Open the static website settings]]
 
 Then select the option for "Use this bucket to host a website". Enter the suggested "index.html" for "Index document", and "error.html" for "Error document". Then select "Save".
 
-![Enable the static website settings](/images/github-to-s3--bucket--website--enable.png)
+[[images/github-to-s3--bucket--website--enable.png|alt=Enable the static website settings]]
 
 ## Automating the deployments
 
@@ -86,13 +86,13 @@ If you have not already, you'll need to set up your Github repository to be "fol
 
 Now we need to tell CircleCI our credentials for logging into S3. Open the credentials.csv file that you downloaded above (from the "Setting up an IAM account" section). In CircleCI, go to the Edit page for your project. Look for the cog icon in the upper right:
 
-![Cog icon for editing settings for a project in CircleCI](/images/github-to-s3--circleci--cog.png)
+[[images/github-to-s3--circleci--cog.png|alt=Cog icon for editing settings for a project in CircleCI]]
 
 Next select "Environment Variables" in the left sidebar. Use the "Add variable" button to add these 2 variables: AWS_ACCESS_KEY_ID and AWS_SECRET_ACCESS_KEY. Use the credentials.csv file to find the values to use.
 
-![Adding variable for Access ID in CircleCI](/images/github-to-s3--circleci--variables--id.png)
+[[images/github-to-s3--circleci--variables--id.png|alt=Adding variable for Access ID in CircleCI]]
 
-![Adding variable for Access secret in CircleCI](/images/github-to-s3--circleci--variables--secret.png)
+[[images/github-to-s3--circleci--variables--secret.png|alt=Adding variable for Access secret in CircleCI]]]
 
 #### CircleCI configuration file
 
