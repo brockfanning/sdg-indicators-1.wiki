@@ -74,8 +74,8 @@ When we continue adding rows for toddlers, kids, etc, the dataset continues to g
 Now that we have defined Wide versus Tidy, how are they different in practice? Why would you choose one over the other?
 
 Next in this series:
-[[Wide vs Tidy 2: Human readability]]
-[[Wide vs Tidy 3: Machine readability]]
-[[Wide vs Tidy 4: Data maintenance]]
-[[Wide vs Tidy 5: Disaggregation]]
-[[Wide vs Tidy 6: Questions and conclusions]]
+* [[Wide vs Tidy 2: Human readability]]
+* [[Wide vs Tidy 3: Machine readability]]
+* [[Wide vs Tidy 4: Data maintenance]]
+* [[Wide vs Tidy 5: Disaggregation]]
+* [[Wide vs Tidy 6: Questions and conclusions]]
