@@ -1,6 +1,13 @@
+Previously in this series:
+* [[Wide vs Tidy 1: SDG datasets]]
+* [[Wide vs Tidy 2: Human readability]]
+* [[Wide vs Tidy 3: Machine readability]]
+* [[Wide vs Tidy 4: Data maintenance]]
+* [[Wide vs Tidy 5: Disaggregation]]
+
 ## The question of "Wide vs Tidy"
 
-Given the complexity of the differences between Wide and Tidy, even with the insights provided here, it can be tricky to know which is more appropriate for you. Here are two questions that can be used to guide your decision.
+Given the complexity of the differences between Wide and Tidy, even with the insights provided in this series, it can be tricky to know which is more appropriate for you. Here are two questions that can be used to guide your decision.
 
 ### 1. How disaggregated are your datasets?
 
