@@ -1,6 +1,4 @@
-# Overview
-
-To maintain a dataset for an SDG (Sustainable Development Goal) indicator, you will be starting with a file -- most probably a CSV (comma-separated values) or an Excel file. When you begin to populate this file with data, however, you are faced with an interesting and impactful question: Should the data be formatted as "Wide" data or "Tidy" data?
+To maintain a dataset for a Sustainable Development Goals (SDG) indicator, you will be starting with a file -- most probably a CSV (comma-separated values) or an Excel file. When you begin to populate this file with data, however, you are faced with an interesting and impactful question: Should the data be formatted as "Wide" data or "Tidy" data?
 
 Either choice has pros and cons, so you'll need to inform this decision by considering various factors. This guide aims to lay out these factors and help you get started with the format that is best for your data and preferred workflow.
 
@@ -69,10 +67,10 @@ Now we start filling in the "age" values, and add rows as needed.
 | 2012 | toddlers | 1.3   |
 
 etc...
-When we continue adding rows for toddlers, kids, etc, the dataset continues to get longer, but never gets any wider. This is why "Tidy" is also sometimes called "Long".
+When we continue adding rows for toddlers, kids, etc, the dataset continues to get longer, but never gets any wider.
 
 ## Differences in practice
 
 Now that we have defined Wide versus Tidy, how are they different in practice? Why would you choose one over the other?
 
-(insert link to next post)
+[[Wide vs Tidy 2: Human readability]]
