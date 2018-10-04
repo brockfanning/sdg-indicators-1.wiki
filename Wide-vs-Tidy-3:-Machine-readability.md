@@ -1,10 +1,12 @@
-Previously we looked at differences between Wide and Tidy in terms of human readability. Now we'll turn to the machines.
+Previously in this series:
+* [[Wide vs Tidy 1: SDG datasets]]
+* [[Wide vs Tidy 2: Human readability]]
 
-# Difference #2: Machine-readability
+## Machine-readability
 
-Whereas the "clarity at a glance" difference was important to humans, we'll now turn our attention to the needs of the machines. Ultimately your dataset is going to processed by some code somewhere, so "machine-friendliness" is important. And here, the Tidy format has an edge.
+Whereas the "clarity at a glance" difference was important to humans, we'll now turn our attention to the needs of the machines. Ultimately your dataset is going to processed by some code somewhere, so "machine-friendliness" is important. A buzz-word that applies here is "interoperability".
 
-This edge is more clear when the dataset gets "disaggregated" by 2 or more measures. For example, what if we also measured by gender? Using the Wide format, it might look like this:
+And here, the Tidy format has an edge. All other things being equal, a Tidy dataset is going to be easier for a computer to understand. This can be illustrated by looking at what happens when the dataset gets "disaggregated" by 2 or more measures. For example, what if we also measured by gender? Using the Wide format, it might look like this:
 
 | year | infants | toddlers | female | male   |
 | ---  | ---     | ---      | ---    | ---    |
@@ -67,6 +69,7 @@ It should be mentioned, though, that the Wide format can theoretically be tweake
 
 In this way, a machine can be "told" which group each column belongs to. This does make Wide even wider, however. And it does require that the machine be configured to recognize this naming convention.
 
-## Next steps
-
-Next we'll look at differences between Wide and Tidy from the perspective of the person maintaining the data.
+Next in this series:
+* [[Wide vs Tidy 4: Data maintenance]]
+* [[Wide vs Tidy 5: Disaggregation]]
+* [[Wide vs Tidy 6: Questions and conclusions]]
