@@ -1,6 +1,12 @@
-Difference #4: Complete disaggregation
+Previously in this series:
+* [[Wide vs Tidy 1: SDG datasets]]
+* [[Wide vs Tidy 2: Human readability]]
+* [[Wide vs Tidy 3: Machine readability]]
+* [[Wide vs Tidy 4: Data maintenance]]
 
-Our previous examples showing "disaggregation" were overly simplified for the sake of argument, but now we should examine a completely disaggregated dataset. This dataset includes both aggregated and disaggregated value at each level.
+## Disaggregation in detail
+
+Our previous examples showing "disaggregation" were overly simplified for the sake of argument, but now we should examine a more thoroughly disaggregated dataset. This dataset includes both aggregated and disaggregated value at each level.
 
 For example, a dataset with statistics for "infants" and "toddlers" is incomplete if it doesn't also have statistics for the population as a whole. And simply adding statistics for "male" and "female" is not enough, without also adding statistics for "male infants", "male toddlers", "female infants", and "female toddlers".
 As you might imagine, achieving this level of completeness in a dataset's disaggregation will look quite different, depending on whether you're using Tidy or Wide format. Put simply, Wide gets much wider, and Tidy gets much longer. It's worth remembering that the Wide format's benefit of "clarity at a glance" suffers greatly when this level of disaggregation is reached.
@@ -29,7 +35,7 @@ Now let's "complete" its disaggregation with extra columns.
 
 We've gone from 4 columns to 9. You can imagine how dramatically wider it would get as the number of age groups increases.
 
-By contrast, with the Tidy format the width remains constant. But as before, new rows are added. Starting with the Tidy example from Difference #2 above (which had 24 rows) we add 30 new rows.
+By contrast, with the Tidy format the width remains constant. But as before, new rows are added. Starting with the Tidy example from a previous post (which had 24 rows) we add 30 new rows.
 
 | year | age      | gender | value |
 | ---  | ---      | ---    | ---   |
@@ -89,3 +95,16 @@ By contrast, with the Tidy format the width remains constant. But as before, new
 | 2015 | toddlers | male   | 1.0   |
 
 Notice the first set of rows above, with blank values for both "age" and "gender". This corresponds to the "total" column in the Wide example. So, in a Tidy data set, a blank column means "all".
+
+## Conclusions
+
+This post has not pointed out any new differences between Wide and Tidy, but has pointed to the inevitable results as a dataset becomes more and more disaggregated:
+
+1. The human readability advantage of the Wide format begins to suffer
+2. The ease of reviewing changes to Wide rows becomes beings to suffer
+
+So, as a dataset becomes more disaggregated, the Tidy format becomes more attractive.
+
+Next in this series:
+* [[Wide vs Tidy 6: Questions and conclusions]]
+
