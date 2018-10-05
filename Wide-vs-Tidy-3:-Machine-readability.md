@@ -4,7 +4,7 @@ Previously in this series:
 
 ## Machine-readability
 
-Whereas the "clarity at a glance" difference was important to humans, we'll now turn our attention to the needs of the machines. Ultimately your dataset is going to processed by some code somewhere, so "machine-friendliness" is important. A buzz-word that applies here is "interoperability".
+Whereas the "clarity at a glance" difference was important to humans, we'll now turn our attention to the needs of the machines. Ultimately your dataset is going to be processed by some code somewhere, so "machine-friendliness" is important. A buzz-word that applies here is "interoperability".
 
 And here, the Tidy format has an edge. All other things being equal, a Tidy dataset is going to be easier for a computer to understand. This can be illustrated by looking at what happens when the dataset gets "disaggregated" by 2 or more measures. For example, what if we also measured by gender? Using the Wide format, it might look like this:
 
