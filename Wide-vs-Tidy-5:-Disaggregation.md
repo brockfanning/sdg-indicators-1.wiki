@@ -101,7 +101,7 @@ Notice the first set of rows above, with blank values for both "age" and "gender
 This post has not pointed out any new differences between Wide and Tidy, but has pointed to the inevitable results as a dataset becomes more and more disaggregated:
 
 1. The human readability advantage of the Wide format begins to suffer
-2. The ease of reviewing changes to Wide rows becomes beings to suffer
+2. The ease of reviewing changes to Wide rows begins to suffer
 
 So, as a dataset becomes more disaggregated, the Tidy format becomes more attractive.
 
